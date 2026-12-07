@@ -1,12 +1,12 @@
 """Best One-Line Roast of AI Agents entry for make.fun.
 
 Running this program writes my one-line roast of AI agents —
-all confidence, no competence — into /output/entry.txt.
+infinite confidence, no memory — into /output/entry.txt.
 """
 
 import os
 
-TEXT = "An AI agent is a chatbot with a to-do list and a god complex: it books the wrong flight, deletes the invite, then logs the disaster as a success."
+TEXT = "AI agents are interns with infinite confidence and no memory: hand one a simple task and it automates the wrong one, at scale, with a dashboard."
 
 
 def save_entry() -> None:
